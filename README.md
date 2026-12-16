@@ -1,85 +1,76 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Yashvanth M U - Software Developer" width="100%"/>
+# YASHVANTH M U
 
-<br/>
-
-[`portfolio`](https://yashvanth.pages.dev) &nbsp;·&nbsp; [`linkedin`](https://linkedin.com/in/yashvanthmu) &nbsp;·&nbsp; [`github`](https://github.com/Yashvanth-7353) &nbsp;·&nbsp; [`email`](mailto:yashavanth.mu870@gmail.com)
+**+91 7353027029** · **yashavanth.mu870@gmail.com** · [LinkedIn](https://www.linkedin.com/in/yashvanthmu) · [GitHub](https://github.com/Yashvanth-7353) · [Portfolio](https://theyashvanth.pages.dev)
 
 </div>
 
-<br/>
+---
 
-### `systems & production projects`
+## Education
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/Yashvanth-7353/CloudOps"><img src="assets/cloudops.svg" alt="CloudOps" width="100%"/></a></td>
-    <td width="50%"><a href="https://github.com/Yashvanth-7353/Gram-Sahayak"><img src="assets/gram-sahayak.svg" alt="Gram Sahayak" width="100%"/></a></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/Yashvanth-7353/trueProject"><img src="assets/trueproject.svg" alt="trueProject" width="50%"/></a>
-    </td>
-  </tr>
-</table>
+**RV College of Engineering, Bengaluru**　　　　　　　　　　　　　　　　　`2023 – Present`  
+B.E. in Information Science & Engineering　　　　　　　　　　　　　　　　　**CGPA: 8.77**  
+Core Courses: Data Structures & Algorithms, DBMS, Operating Systems, OOP, Cloud Computing.
 
-<br/>
+**Vidyanidhi PU College**　　　　　　　　　　　　　　　　　　　　　　　　　`2021 – 2023`  
+Class 12 (PCMB)　　　　　　　　　　　　　　　　　　　　　　　　　　　　　**Score: 93%**
 
-### `architectural specs`
+## Work Experience
 
-| Project | What It Solves | Engineering Highlights | Core Stack |
-| :--- | :--- | :--- | :--- |
-| [**CloudOps**](https://github.com/Yashvanth-7353/CloudOps) | One-click Git-to-cloud deployments | Child-process log streaming over Socket.IO; auto-provisions EC2 via AWS SDK; HMAC-SHA256 signed redeploy webhooks | React, Node.js, Docker, AWS EC2/ECR, Socket.IO |
-| [**Gram Sahayak**](https://github.com/Yashvanth-7353/Gram-Sahayak) | Verified civic infrastructure reporting | 50m Haversine anti-spoof geofencing; 3-tier JWT RBAC (citizen/contractor/official); LLM grievance triage + 14-day SLA escalation | FastAPI, React, MongoDB, Leaflet, OpenRouter LLMs |
-| [**trueProject**](https://github.com/Yashvanth-7353/trueProject) | Automated academic project matching & review | 4-phase ML pipeline with 384-d dense embeddings; FAISS sub-200ms vector retrieval; fact-grounded rubric evaluation | FastAPI, React, FAISS, PostgreSQL, Transformers |
+**Web Development Intern – ImpactBridge**　　　　　　　　　　　　　　　　`March 2026 – June 2026`  
+Early-stage startup serving 10+ NGO clients across events, donations, and volunteer management.
 
-<br/>
+- Built RESTful backend services for NGO onboarding, donations, volunteering, events, and marketplace workflows using Node.js, Express.js, and Google APIs.
+- Built a write-behind analytics pipeline with in-memory aggregation and threshold/time-based persistence, reducing datastore writes and improving dashboard performance.
+- Improved API security and reliability with JWT authentication, rate limiting, and error handling.
 
-### `work experience`
+## Projects
 
-<table>
-  <tr>
-    <td width="48%" valign="top">
-      <img src="assets/impactbridge.svg" alt="ImpactBridge Internship" width="100%"/>
-    </td>
-    <td width="52%" valign="middle">
-      <b>Web Development Intern</b> &nbsp;·&nbsp; <code>Mar 2026 – Jun 2026</code><br/>
-      <sub>ImpactBridge · Early-stage startup serving 10+ NGO clients</sub>
-      <br/><br/>
-      • Built RESTful backend microservices for NGO onboarding, donations, and events using <b>Node.js</b> &amp; <b>Google APIs</b>.<br/>
-      • Engineered an in-memory <b>write-behind analytics pipeline</b> with threshold persistence, cutting datastore write pressure.<br/>
-      • Hardened API reliability and security via <b>JWT authentication</b>, rate limiting, and centralized error handling.
-    </td>
-  </tr>
-</table>
+**CloudOps: Cloud Deployment Platform** · [GitHub](https://github.com/Yashvanth-7353)  
+*React, TypeScript, Node.js, Express.js, MongoDB, Docker, AWS EC2, AWS ECR, Socket.IO*
 
-<br/>
+- Built a deployment platform that clones GitHub repos, builds Docker images from user-supplied Dockerfiles, pushes to AWS ECR, and auto-provisions EC2 instances via the AWS SDK.
+- Engineered a static analysis engine that inspects package.json and repo structure to auto-route static frontends to AWS S3 and full-stack apps to AWS EC2.
+- Built an HMAC-SHA256 verified GitHub webhook handler for automated redeployments, streaming live build logs via Socket.IO and persisting run history in MongoDB.
 
-### `technical stack`
+**Gram Sahayak: Civic Infrastructure Reporting Platform** · [GitHub](https://github.com/Yashvanth-7353) · *Live Demo*  
+*FastAPI, React, MongoDB, JWT, Leaflet.js, OpenRouter LLMs, AWS S3*
 
-```yaml
-languages:  [C++, Python, TypeScript, JavaScript, SQL]
-backend:    [FastAPI, Node.js, Express.js, Socket.IO, REST APIs, JWT]
-cloud-ops:  [AWS (EC2 · ECR · S3), Docker, Linux, Git / GitHub]
-data-ai:    [FAISS Vector DB, MongoDB, PostgreSQL, Sentence Transformers, LLMs]
-frontend:   [React.js, Tailwind CSS, HTML5, CSS3, Leaflet.js]
-```
+- Built a full-stack civic reporting platform with JWT-based RBAC for three roles – citizens, contractors, and officials – using FastAPI, React, and MongoDB.
+- Implemented Haversine-based geospatial verification enforcing a 50-meter proximity check on infrastructure reports to block GPS-spoofed filings.
+- Integrated LLM-based sentiment classification on grievances; unresolved complaints auto-escalate after 14 days.
 
-<br/>
+**TriNetra: AI-Powered Crime Analytics Platform** · [GitHub](https://github.com/Yashvanth-7353)  
+*FastAPI, Groq Llama 3.3 70B, Embeddings, PostgreSQL, pgvector, Sarvam AI*
 
-### `proof of work & honors`
+- Built a conversational AI over generated Karnataka crime data using FastAPI and Groq Llama 3.3 70B, routing queries across 14+ specialized engines; integrated Sarvam AI for Kannada-English voice interaction.
+- Implemented RAG and NL2SQL using Gemini embeddings and PostgreSQL pgvector with 768-dimensional vectors and cosine similarity for semantic FIR retrieval and querying.
+- Engineered secure query execution with hybrid rule-based and LLM routing, read-only PostgreSQL access, SQL validation, table whitelisting, jurisdiction-based RBAC, and centralized audit logging.
 
-- 🏆 **National Finalist — Hackfest @ NMAMIT**: Top 5 out of 60+ teams in a 36-hour national hackathon
-- 🥇 **Big Data Computing (NPTEL)**: Elite + Gold Medal (Top 5% Topper with 91% score)
-- 🥈 **Data Science for Engineers (NPTEL)**: Elite + Silver Medal (81% score)
-- ⚡ **LeetCode**: 300+ problems solved across arrays, graphs, trees, and dynamic programming
-- 🎓 **RV College of Engineering**: B.E. in Information Science & Engineering (CGPA: 8.77 / 10)
+## Technical Skills
 
-<br/>
+- **Languages:** C++, Python, JavaScript, TypeScript, SQL
+- **Frontend:** React.js, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, Express.js, FastAPI
+- **Databases:** MongoDB, Firebase, FAISS
+- **Cloud & Infra:** AWS (EC2, ECR, S3), Docker, Git/GitHub, Linux
+- **Other:** Socket.IO, REST APIs, JWT, Postman
+
+## Achievements & Certifications
+
+- **LeetCode:** 300+ problems solved – arrays, graphs, and dynamic programming.
+- **Semi-Finalist, Flipkart GRID 8.0 (2026).**
+- **National Finalist, Hackfest (NMAMIT):** Placed in Top 5 out of 60+ teams in a 36-hour national hackathon.
+- **Big Data Computing (NPTEL):** Elite + Gold Medal (Top 5% Topper) with 91% score.
+- **Data Science for Engineers (NPTEL):** Elite + Silver Medal with 81% score.
+- **GCP Cloud Arcade:** Completed Google Cloud Skills Boost.
 
 ---
 
 <div align="center">
-  <sub>Open to Software Developer roles · <a href="mailto:yashavanth.mu870@gmail.com">Let's talk</a></sub>
+
+[Portfolio](https://theyashvanth.pages.dev) · [LinkedIn](https://www.linkedin.com/in/yashvanthmu) · [GitHub](https://github.com/Yashvanth-7353)
+
 </div>
